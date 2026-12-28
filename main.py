@@ -92,6 +92,36 @@ have been living in that lie for three hours." Counted in
 session before shipping: 95 characters, one line, well under
 the 160 gate; the validator below still enforces the gate
 before writing.
+
+Leap round 2 revision (evening, same day): re-duelling the
+wrong-chat champion against the live field legs showed its
+weakest leg was only level with the field, so I drafted a
+second leap family and screened it head-to-head against the
+champion and each field leg. Most drafts died on the same
+fault: the prop did no work, or the tail explained instead
+of landing. The survivor revisits lane 1, the shower stall,
+but fixes its fault — the shower is no longer avoidance,
+it is where the perfect reply was actually delivered, to
+the wrong audience. "I replied perfectly, in the shower,
+to the shampoo bottle" is the genuine confession (everyone
+has rehearsed the perfect reply aloud, alone); "It said
+nothing, which felt like approval" is the fresh angle and
+the second laugh: silence read as sign-off is exactly why
+the real reply never got sent, so the delay prices itself
+without a clock. The bottle is not interchangeable — it is
+the one audience guaranteed to approve — and the line is
+screenshot-stealable as a complete excuse chain in one
+breath. It beat the champion head-to-head and every field
+leg, with a stronger weakest leg, so it replaces the
+wrong-chat line as the entry.
+
+Final winner: "Sorry — I replied perfectly, in the shower,
+to the shampoo bottle. It said nothing, which felt like
+approval." Counted in session before shipping: 109
+characters, one line, under the 160 gate; the em dash is
+three UTF-8 bytes, so with the trailing newline the output
+is 112 bytes. The validator below still enforces the
+160-character gate before writing.
 """
 
 import os
@@ -104,14 +134,16 @@ OUTPUT_PATH = "/output/entry.txt"
 
 # Judge criteria, most important first: genuine late-reply excuse,
 # fresh angle, single-breath snap, light plausibility,
-# screenshotable. Typing "on my way" into the wrong chat is the
-# genuine excuse; "living in that lie for three hours" is the
-# fresh angle and the snap at once — the delay is priced, the
-# sender is implicated, and at 95 characters the line needs no
-# setup, which is the stealable leg.
+# screenshotable. Rehearsing the perfect reply aloud in the
+# shower is the genuine excuse; delivering it to the shampoo
+# bottle and reading its silence as approval is the fresh
+# angle and the snap at once — the approval is why the real
+# reply never got sent, so the delay prices itself, and at
+# 109 characters the line needs no setup, which is the
+# stealable leg.
 LATE_EXCUSE = (
-    "Sorry — I typed 'on my way' to the wrong chat and have been "
-    "living in that lie for three hours."
+    "Sorry — I replied perfectly, in the shower, to the shampoo "
+    "bottle. It said nothing, which felt like approval."
 )
 
 
