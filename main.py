@@ -61,6 +61,9 @@ the rounder number would cost either the six hours (the price
 of the delay) or the witness button (the whole escalation), and
 the brief ranks the fresh angle and the snap above brevity for
 its own sake. 121 of 160 still reads in one breath.
+
+Continuation check: re-ran the gate arithmetic in-session and
+confirmed 121 characters / 124 output bytes, champion unchanged.
 """
 
 import os
