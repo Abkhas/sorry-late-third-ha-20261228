@@ -64,6 +64,34 @@ its own sake. 121 of 160 still reads in one breath.
 
 Continuation check: re-ran the gate arithmetic in-session and
 confirmed 121 characters / 124 output bytes, champion unchanged.
+
+Leap revision (late afternoon, same day): the third-ha line is
+charming but it is about editing, and the field's strongest
+late-reply excuses are about a small social lie that compounds.
+Re-reading the brief against that: the winner needs a genuine
+excuse a person would really send, a fresh angle, and a button
+that prices the delay. So I drafted a second family around the
+wrong-chat confession — everyone has typed "on my way" into the
+wrong thread, and the funny part is not the typo, it is the
+cowardice afterwards: noticing, saying nothing, and letting the
+lie age. "Living in that lie for three hours" turns a one-second
+mistake into a chosen residence, which is the consequence beat
+the third-ha line reaches for, but here the sender is implicated
+instead of the punctuation. It is shorter, it needs no setup,
+and the three hours price the delay exactly like the six hours
+did. Alternatives weighed and dropped: the shower rehearsal
+(the rinse does no work), the cat liking old photos (cute, but
+the cat is the actor, not the sender), the unsent nod (good
+image, ends on explanation), the two-minute nap season finale
+(tall tale, plausibility drains). The wrong-chat line keeps the
+confession, the fresh angle, and the snap in one breath, so it
+replaces the third-ha line as the entry.
+
+New winner: "Sorry — I typed 'on my way' to the wrong chat and
+have been living in that lie for three hours." Counted in
+session before shipping: 95 characters, one line, well under
+the 160 gate; the validator below still enforces the gate
+before writing.
 """
 
 import os
@@ -76,13 +104,14 @@ OUTPUT_PATH = "/output/entry.txt"
 
 # Judge criteria, most important first: genuine late-reply excuse,
 # fresh angle, single-breath snap, light plausibility,
-# screenshotable. Drafting at 9 and losing six hours to the third
-# ha is the genuine excuse and the fresh angle at once; "has now
-# seen things" is the snap, and at 121 characters the line needs
-# no setup, which is the stealable leg.
+# screenshotable. Typing "on my way" into the wrong chat is the
+# genuine excuse; "living in that lie for three hours" is the
+# fresh angle and the snap at once — the delay is priced, the
+# sender is implicated, and at 95 characters the line needs no
+# setup, which is the stealable leg.
 LATE_EXCUSE = (
-    "Sorry — I drafted this at 9, then spent six hours deciding "
-    "if 'haha' needed a third ha. The third ha has now seen things."
+    "Sorry — I typed 'on my way' to the wrong chat and have been "
+    "living in that lie for three hours."
 )
 
 
